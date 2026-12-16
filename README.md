@@ -41,6 +41,12 @@ npm run test:sites
 - Antes do uso real, ative a integração Supabase e valide autenticação, políticas de acesso e recuperação de senha com o [guia do painel](SETUP-PAINEL.md).
 - Não incluir credenciais, proposta comercial ou dados pessoais da cliente no repositório.
 
+## Checklist de aceite da vitrine conectada
+
+- Em um celular, confirme se a vitrine carrega produtos publicados reais. Faça uma sacola fictícia com variantes e confira a mensagem de revisão, sem enviar o pedido.
+- Compare o destinatário de “Finalizar no WhatsApp” com o número confirmado pela lojista. A troca de número no modo demonstrativo não altera o destino da versão conectada.
+- Valide o acesso da lojista com a própria conta: entrar, atualizar uma peça de teste e receber um e-mail real de recuperação que volte ao painel correto. Consultas com dados simulados não comprovam esses passos.
+
 ## Publicação
 
 `npm run build` gera `dist/client` para hospedagem estática. O adaptador Sites do template foi preservado. GitHub armazena código; push não publica automaticamente um site.
